@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*
+!data/raw/student_personal_finance.csv
+models/lr_model/data/*
