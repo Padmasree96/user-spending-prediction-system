@@ -145,6 +145,18 @@ Feature Vector Creation
 
 ---
 
+## Sample Model Output
+User_ID | Actual_Spend | Predicted_Spend
+----------------------------------------
+101     | 5200         | 5032.41
+102     | 3400         | 3581.77
+103     | 8900         | 8675.23
+
+
+Model Metric:
+
+RMSE: 214.62
+
 ## Future Enhancements
 
 * Multi-model comparison (Random Forest, XGBoost)
