@@ -156,18 +156,3 @@ Feature Vector Creation
 * Automated retraining pipeline
 * User segmentation layer
 
----
-
-## Project Category
-
-* AI Project
-* Machine Learning System
-* Predictive Analytics Platform
-* Financial AI System
-* ML Engineering Project
-
----
-
-## Final Description Line (for portfolio / LinkedIn / resume)
-
-"Built an end-to-end machine learning system to predict user spending using historical financial data, implementing full data pipelines, feature engineering, regression modeling, and evaluation using Apache Spark and Databricks."
